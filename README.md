@@ -71,7 +71,7 @@ Save them in a folder named `screenshots` and add them to this repository.
 
 - `GET /` — displays the form
 - `POST /profile` — validates JSON profile data and returns 
-Project Screenshots
+##Project Screenshots
 
 1. Valid Submission
 
@@ -99,7 +99,7 @@ HTML entered in the bio field is displayed as plain text instead of being execut
 - Error handling
 - Safe text rendering
 
-Technologies Used
+##Technologies Used
 
 - Python
 - Flask
