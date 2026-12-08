@@ -77,21 +77,20 @@ Project Screenshots
 
 The application successfully generates a profile card with valid user details.
 
-"Valid Submission" (valid.png.jpeg)
+![Valid Submission](valid.png.jpeg)
 
 2. Invalid Submission
 
 The application displays an error message when an invalid image URL is entered.
 
-"Invalid Submission" (invalid.png.jpeg)
-
+![Invalid Submission](invalid.png.jpeg)
 3. HTML Safety Test
 
 HTML entered in the bio field is displayed as plain text instead of being executed.
 
-"HTML Safety Test" (safe-text.png.jpeg)
+![HTML Safety Test](safe-text.png.jpeg)
 
-Project Features
+##Project Features
 
 - Profile card generation
 - User input validation
